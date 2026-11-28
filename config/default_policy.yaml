@@ -4,11 +4,11 @@ runtime:
   tax_reporting_currency: KRW
   live_trading_enabled: false
   broker_base_url: https://openapi.tossinvest.com
-  toss_openapi_schema_version: 1.2.24
-  toss_openapi_schema_hash: 7e753c21dc4b938d8f9610ce3efd6542783018977cb030e39db5a006f5b59d40
+  toss_openapi_schema_version: 1.2.31
+  toss_openapi_schema_hash: 3509799db0ab7e85e811728dc98f5e64265891ca3c5631c40f306482d78c4b0c
   toss_openapi_schema_hash_source: https://openapi.tossinvest.com/openapi-docs/latest/openapi.json
   toss_openapi_contract_review: config/toss_openapi_contract.json
-  # OpenAPI 1.2.24 explicitly documents paginated CLOSED order history.
+  # Toss OpenAPI explicitly documents paginated CLOSED order history.
   # Poll it with a bounded overlap window so fills that disappear from OPEN
   # between six-hour Foundation runs remain observable and replayable.
   closed_order_listing_supported: true
