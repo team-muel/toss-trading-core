@@ -1,0 +1,8 @@
+# Toss REST 1.2.32 baseline candidate — 2026-12-03 KST
+
+- Maintenance umbrella: AMA-135. Base: a29aae1eb80cb94467c92590901ce577dcd15cb8.
+- [Scheduled CI 47006862545](https://github.com/team-muel/toss-trading-core/actions/runs/47006862545) passed 1,975 Python 3.11 tests before the live verifier rejected the old version and digest. The 3.12 job was canceled after observing the same provider drift.
+- The raw bytes from the [official REST document](https://openapi.tossinvest.com/openapi-docs/latest/openapi.json) independently reproduced the CI response SHA-256 `c5575957e7e6c898da2fb3c825f4f37498a56d5cc02636868844bfa7b58609a1`.
+- Against the [1.2.31 index](toss_openapi_1_2_31_observed_2026-11-28.json), all 43 method/path keys and 109 schema hashes match. No required operation hash changed; two disabled write-operation objects differ: `POST /api/v1/orders` and `POST /api/v1/orders/{orderId}/modify`. All 134 distinct local references in the current document resolve. The old index does not cover other top-level or shared components, so it cannot establish whole-document semantic equivalence or real provider behavior.
+- [1.2.32 hash index](toss_openapi_1_2_32_observed_2026-12-03.json). This candidate changes version/digest pins and evidence only. Classifications, CI triggers, verifier behavior, and disabled order capabilities remain unchanged. No account request, authentication, order, deployment or production action occurred.
+- The old pins reproduced version and digest errors on the exact raw response. The proposed pins pass that same verifier locally. Independent review and both remote CI jobs remain required before any merge.

@@ -4,8 +4,8 @@ runtime:
   tax_reporting_currency: KRW
   live_trading_enabled: false
   broker_base_url: https://openapi.tossinvest.com
-  toss_openapi_schema_version: 1.2.31
-  toss_openapi_schema_hash: 3509799db0ab7e85e811728dc98f5e64265891ca3c5631c40f306482d78c4b0c
+  toss_openapi_schema_version: 1.2.32
+  toss_openapi_schema_hash: c5575957e7e6c898da2fb3c825f4f37498a56d5cc02636868844bfa7b58609a1
   toss_openapi_schema_hash_source: https://openapi.tossinvest.com/openapi-docs/latest/openapi.json
   toss_openapi_contract_review: config/toss_openapi_contract.json
   # Toss OpenAPI explicitly documents paginated CLOSED order history.
