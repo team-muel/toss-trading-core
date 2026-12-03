@@ -5,7 +5,7 @@
 ## Official Base
 
 - Approved schema version: `1.2.32`
-- Approved SHA-256: `3509799db0ab7e85e811728dc98f5e64265891ca3c5631c40f306482d78c4b0c`
+- Approved SHA-256: `c5575957e7e6c898da2fb3c825f4f37498a56d5cc02636868844bfa7b58609a1`
 - Base server: `https://openapi.tossinvest.com`
 - Auth: OAuth2 Client Credentials Grant
 - Token endpoint: `POST /oauth2/token`
